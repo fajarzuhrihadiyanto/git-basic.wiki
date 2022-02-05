@@ -32,9 +32,9 @@ Add is command to add new file or modified file from our local repository to ind
 This command will not change current repository until commit.
 To add file(s), type command :
 ~~~
-git add [<pathspec>…​]
+git add <pathspec>…
 ~~~
-- ```[<pathspec>…​]``` file(s) path to be added
+- ```<pathspec>…​``` file(s) path to be added. use dot (.) to add all new and modified file(s) to staging area
 
 Learn more about add here : https://git-scm.com/docs/git-add
 
