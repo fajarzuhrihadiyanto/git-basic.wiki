@@ -9,6 +9,18 @@ git clone <repository> [<directory>]
 
 Learn more about clone here : https://git-scm.com/docs/git-clone
 
+## status
+status is command to check working tree status.
+Information given :
+- current branch and branch status (ahead, up to date, behind)
+- all changes (new file(s), modified file(s), deleted file(s))
+To check status, type command :
+~~~
+git status
+~~~
+
+Learn more about status here : https://git-scm.com/docs/git-status
+
 ## fetch
 Fetch is command to fetch refs (branch and/or tags) from one or more repository (in this case, remote repository).
 Simply, we can track remote repository using fetch command. To fetch from remote repository, type command :
