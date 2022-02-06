@@ -50,6 +50,20 @@ git add <pathspec>…
 
 Learn more about add here : https://git-scm.com/docs/git-add
 
+## restore
+Restore is command to restore working tree to condition right before changes.
+To restore working tree, type command :
+~~~
+git restore [--staged] [--worktree] <pathspecs>...
+~~~
+- ```<pathspec>…​``` file(s) path to be restored. use dot (.) to restore new and modified file(s)
+- ```[--staged]``` if --staged is passed, all staged file(s) will be unstaged
+- ```[--worktree]``` if --worktree is passed, all new and modified file(s) in worktree will be restored
+
+Note : if neither --staged nor --worktree passed, the default will be file(s) in worktree
+
+Learn more about restore here : https://git-scm.com/docs/git-restore
+
 ## commit
 Commit is a command to record change(s) to the repository.
 Only file(s) in staging area will be committed to the current repository, so make sure to add file to staging area before commit.
